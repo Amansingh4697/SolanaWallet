@@ -1,0 +1,103 @@
+/* MAIN CONTAINER */
+.wallet-container {
+  max-width: 750px;
+  margin: auto;
+  padding: 30px;
+  text-align: center;
+  font-family: "Inter", sans-serif;
+}
+
+/* TITLE */
+.title {
+  font-size: 28px;
+  margin-bottom: 20px;
+  font-weight: 700;
+  color: #3a3a3a;
+}
+
+/* BUTTONS */
+.btn {
+  background: #6b4eff;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+  margin: 10px 0;
+}
+
+.btn:hover {
+  background: #5a3dee;
+}
+
+.btn.secondary {
+  background: #00c77b;
+}
+
+.btn.secondary:hover {
+  background: #00b46f;
+}
+
+/* MNEMONIC BOX */
+.mnemonic-box {
+  margin-top: 20px;
+  padding: 20px;
+  background: #fafafa;
+  border-radius: 12px;
+  border: 1px solid #ececec;
+  text-align: left;
+}
+
+.mnemonic-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.mnemonic-word {
+  background: white;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* WALLET CARDS */
+.wallet-list {
+  margin-top: 30px;
+}
+
+.wallet-card {
+  background: white;
+  border: 1px solid #e6e6e6;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  text-align: left;
+  transition: 0.2s;
+}
+
+.wallet-card:hover {
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.08);
+  transform: translateY(-2px);
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 600px) {
+  .wallet-container {
+    padding: 15px;
+  }
+
+  .title {
+    font-size: 22px;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}
